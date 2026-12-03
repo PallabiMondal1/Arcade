@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   },
   description:
     "Play free browser arcade games online with instant controls and new games added regularly.",
+  verification: {
+    google: "IXJ9WL7K4AvYXKx0C5W2XyV3KoSdeSKLW4Lkn5VuWu8",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
