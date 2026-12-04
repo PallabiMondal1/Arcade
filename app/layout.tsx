@@ -12,11 +12,14 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE_NAME = "Arcavo";
+const SITE_URL = "https://my-arcade.arcadespark.workers.dev";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://my-arcade.arcadespark.workers.dev"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "My Arcade — Play Free Browser Games",
-    template: "%s | My Arcade",
+    default: `${SITE_NAME} — Play Free Browser Arcade Games`,
+    template: `%s | ${SITE_NAME}`,
   },
   description:
     "Play free browser arcade games online with instant controls and new games added regularly.",
@@ -25,13 +28,26 @@ export const metadata: Metadata = {
   },
 };
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE_NAME,
+  url: `${SITE_URL}/`,
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
