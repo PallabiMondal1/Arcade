@@ -19,6 +19,18 @@ export default function Home() {
             Dodge falling blocks and beat your high score.
           </p>
         </Link>
+        <Link
+          href="/play/snake"
+          className="p-6 bg-slate-900 border border-slate-800 hover:border-sky-500 rounded-xl transition"
+        >
+          <div className="h-32 bg-slate-800 rounded-lg mb-4 flex items-center justify-center text-sky-400 font-mono text-lg">
+            [ NEON SNAKE ]
+          </div>
+          <h2 className="text-xl font-semibold">NEON SNAKE</h2>
+          <p className="text-sm text-slate-400 mt-1">
+            Eat, grow longer, and survive the grid without biting your tail.
+          </p>
+        </Link>
       </div>
     </main>
   );
