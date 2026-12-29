@@ -10,5 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: `${SITE_URL}/play/dodger`,
     },
+    {
+      url: `${SITE_URL}/play/snake`,
+    },
   ];
 }
