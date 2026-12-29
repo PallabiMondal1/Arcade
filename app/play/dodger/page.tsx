@@ -3,7 +3,7 @@ import BlockDodger from "@/components/games/BlockDodger";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Play Block Dodger Online Free | My Arcade",
+  title: "Play Block Dodger Online Free | Arcavo",
   description:
     "Play Block Dodger free in your browser on desktop or mobile. Dodge falling blocks, beat levels, and set a new high score—no download required.",
 };
